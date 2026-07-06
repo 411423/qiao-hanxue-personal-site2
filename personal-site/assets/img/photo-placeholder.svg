@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Professional photo placeholder</title>
+  <desc id="desc">A clean placeholder for a future professional portrait.</desc>
+  <rect width="720" height="900" fill="#fbfbf8"/>
+  <rect x="36" y="36" width="648" height="828" rx="18" fill="#ffffff" stroke="#d8dee2" stroke-width="2"/>
+  <circle cx="360" cy="310" r="112" fill="#e7f3f1" stroke="#0f766e" stroke-width="5"/>
+  <path d="M190 684c20-118 91-184 170-184s150 66 170 184" fill="#f4eceb" stroke="#8a3a3a" stroke-width="5" stroke-linecap="round"/>
+  <text x="360" y="315" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="84" font-weight="700" fill="#0f766e">QH</text>
+  <text x="360" y="765" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2933">Photo Placeholder</text>
+  <text x="360" y="810" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#5f6c72">Replace with professional portrait</text>
+</svg>
